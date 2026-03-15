@@ -59,8 +59,8 @@ Located in the `Frontend/` directory, this is a Flask-based web application that
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository-url>
-   cd <project-directory>/CODE
+   git clone https://github.com/dayavallepu/Subjective-Answer-analysis-using-Machine-Learning.git
+   cd Subjective-Answer-analysis-using-Machine-Learning/CODE
    ```
 
 2. **Backend Setup:**
